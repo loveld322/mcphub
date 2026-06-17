@@ -9,7 +9,6 @@ import {
   Palette,
   Cloud,
   Bot,
-  ShieldCheck,
   MessageSquare,
   Folder,
   Code,
@@ -21,7 +20,7 @@ const categoryIcons: Record<string, React.ComponentType<{ className?: string }>>
   design: Palette,
   cloud: Cloud,
   "ai-agent": Bot,
-  security: ShieldCheck,
+  security: Shield,
   communication: MessageSquare,
   "file-system": Folder,
   framework: Code,
@@ -32,7 +31,6 @@ export function ServerCard({ server }: { server: MCPServer }) {
 
   return (
     <div className="group relative rounded-xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md">
-      {/* Top row */}
       <div className="mb-3 flex items-start justify-between">
         <div className="flex items-center gap-2.5">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-100 text-slate-600">
@@ -61,16 +59,11 @@ export function ServerCard({ server }: { server: MCPServer }) {
         </div>
       </div>
 
-      {/* Description */}
       <p className="mb-3 text-sm leading-relaxed text-slate-600">{server.description}</p>
 
-      {/* Tags */}
       <div className="mb-3 flex flex-wrap gap-1">
         {server.tags.slice(0, 4).map((tag) => (
-          <span
-            key={tag}
-            className="rounded bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500"
-          >
+          <span key={tag} className="rounded bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500">
             {tag}
           </span>
         ))}
@@ -79,7 +72,6 @@ export function ServerCard({ server }: { server: MCPServer }) {
         </span>
       </div>
 
-      {/* Install / Link */}
       <div className="flex items-center gap-2">
         {server.installCmd ? (
           <code className="flex-1 truncate rounded bg-slate-900 px-2.5 py-1.5 text-[11px] text-green-300 select-all">
