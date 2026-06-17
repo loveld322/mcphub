@@ -4,7 +4,6 @@ import {
   ExternalLink,
   Terminal,
   Shield,
-  Bookmark,
   Globe,
   Database,
   Palette,
