@@ -1,10 +1,10 @@
+[中文文档](./README_CN.md) | English
+
 # 🧩 MCPHub
 
 **The open-source MCP Server Directory — discover, deploy, and monitor MCP servers.**
 
 MCPHub is a community-driven registry for the [Model Context Protocol (MCP)](https://modelcontextprotocol.io) ecosystem. Browse 20+ MCP servers across 9 categories, with one-click install commands for Claude, Cursor, Codex, and any MCP-compatible AI agent.
-
-![MCPHub Screenshot](public/og.png)
 
 ## Why MCPHub?
 
@@ -23,13 +23,12 @@ MCPHub fills that gap. It's like **npm for MCP** — a registry where you can:
 - **Search & Filter** — Find servers by name, description, tag, or category
 - **Stats Dashboard** — Total servers, stars, and SDK download volume
 - **Static Site** — Built with Next.js static export, deployable anywhere (GitHub Pages, Vercel, etc.)
-- **Bilingual** — English-first, Chinese-ready metadata
 
 ## Quick Start
 
 ```bash
 # Clone
-git clone https://github.com/YOUR_USERNAME/mcphub.git
+git clone https://github.com/loveld322/mcphub.git
 cd mcphub
 
 # Install
@@ -54,7 +53,7 @@ Have an MCP server you want listed? Open a PR editing `src/lib/data.ts`:
   owner: "your-github-username",
   repo: "your-username/your-repo",
   description: "What your MCP server does...",
-  category: "browser", // pick from: browser, database, design, cloud, ai-agent, security, communication, file-system, framework
+  category: "browser",
   stars: 42,
   language: "TypeScript",
   url: "https://github.com/your-username/your-repo",
@@ -77,7 +76,6 @@ Have an MCP server you want listed? Open a PR editing `src/lib/data.ts`:
 - [ ] One-click deploy (Vercel for MCP servers)
 - [ ] GitHub star auto-sync
 - [ ] CLI tool (`npx mcphub list`)
-- [ ] Chinese (中文) UI
 - [ ] MCP server monitoring & analytics
 
 ## License
