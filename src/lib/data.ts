@@ -279,6 +279,18 @@ export const mcpServers: MCPServer[] = [
     tags: ["scraping", "data-extraction", "web"],
   },
   {
+    id: "xquik",
+    name: "Xquik",
+    owner: "Xquik-dev",
+    repo: "Xquik-dev/x-twitter-scraper",
+    description: "MCP server for X/Twitter search, profile timelines, follower exports, media workflows, monitors, webhooks, and confirmation-gated posting.",
+    category: "communication",
+    stars: 115,
+    language: "JavaScript",
+    url: "https://github.com/Xquik-dev/x-twitter-scraper",
+    tags: ["x", "twitter", "social-media", "monitoring"],
+  },
+  {
     id: "dive",
     name: "Dive",
     owner: "OpenAgentPlatform",
