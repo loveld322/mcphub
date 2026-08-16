@@ -290,6 +290,20 @@ export const mcpServers: MCPServer[] = [
     url: "https://github.com/OpenAgentPlatform/Dive",
     tags: ["desktop", "host", "llm", "gui"],
   },
+  {
+    id: "agent-qa",
+    name: "Agent QA",
+    owner: "Vostride",
+    repo: "vostride/agent-qa",
+    description: "First-party local MCP server for authoring, validating, running, and triaging natural-language web and mobile QA tests through Agent QA.",
+    category: "browser",
+    stars: 845,
+    language: "TypeScript",
+    url: "https://github.com/vostride/agent-qa",
+    installCmd: "npx -y agent-qa mcp",
+    official: true,
+    tags: ["testing", "qa", "browser", "mobile", "automation"],
+  },
 ];
 
 export function getServersByCategory(category: string): MCPServer[] {
